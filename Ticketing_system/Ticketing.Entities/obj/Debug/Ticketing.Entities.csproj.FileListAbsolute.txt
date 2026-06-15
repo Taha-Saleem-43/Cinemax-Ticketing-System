@@ -1,0 +1,12 @@
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\bin\Debug\Ticketing.Entities.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\bin\Debug\Ticketing.Entities.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\obj\Debug\Ticketing.Entities.csproj.AssemblyReference.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\obj\Debug\Ticketing.Entities.csproj.CoreCompileInputs.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\obj\Debug\Ticketing.Entities.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.Entities\obj\Debug\Ticketing.Entities.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\bin\Debug\Ticketing.Entities.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\bin\Debug\Ticketing.Entities.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\obj\Debug\Ticketing.Entities.csproj.AssemblyReference.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\obj\Debug\Ticketing.Entities.csproj.CoreCompileInputs.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\obj\Debug\Ticketing.Entities.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.Entities\obj\Debug\Ticketing.Entities.pdb

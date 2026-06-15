@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B0000003-0000-0000-0000-000000000003}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Ticketing.BLL</RootNamespace>
+    <AssemblyName>Ticketing.BLL</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BusinessException.cs" />
+    <Compile Include="ServiceFactory.cs" />
+    <Compile Include="Security\PasswordHasher.cs" />
+    <Compile Include="Interfaces\IAuthService.cs" />
+    <Compile Include="Interfaces\IMovieService.cs" />
+    <Compile Include="Interfaces\IPosterService.cs" />
+    <Compile Include="Interfaces\ICinemaHallService.cs" />
+    <Compile Include="Interfaces\IBookingService.cs" />
+    <Compile Include="Interfaces\IReportService.cs" />
+    <Compile Include="Interfaces\IShowtimeService.cs" />
+    <Compile Include="Services\AuthService.cs" />
+    <Compile Include="Services\MovieService.cs" />
+    <Compile Include="Services\PosterService.cs" />
+    <Compile Include="Services\CinemaHallService.cs" />
+    <Compile Include="Services\BookingService.cs" />
+    <Compile Include="Services\ReportService.cs" />
+    <Compile Include="Services\ShowtimeService.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Ticketing.Entities\Ticketing.Entities.csproj">
+      <Project>{E0000001-0000-0000-0000-000000000001}</Project>
+      <Name>Ticketing.Entities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Ticketing.DAL\Ticketing.DAL.csproj">
+      <Project>{D0000002-0000-0000-0000-000000000002}</Project>
+      <Name>Ticketing.DAL</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

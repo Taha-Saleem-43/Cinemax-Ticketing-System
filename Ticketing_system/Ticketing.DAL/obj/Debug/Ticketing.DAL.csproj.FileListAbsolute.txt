@@ -1,0 +1,18 @@
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\bin\Debug\Ticketing.DAL.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\bin\Debug\Ticketing.DAL.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\bin\Debug\Ticketing.Entities.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\bin\Debug\Ticketing.Entities.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\obj\Debug\Ticketing.DAL.csproj.AssemblyReference.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\obj\Debug\Ticketing.DAL.csproj.CoreCompileInputs.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\obj\Debug\Ticketin.70F80F8F.Up2Date
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\obj\Debug\Ticketing.DAL.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.DAL\obj\Debug\Ticketing.DAL.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\bin\Debug\Ticketing.DAL.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\bin\Debug\Ticketing.DAL.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\bin\Debug\Ticketing.Entities.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\bin\Debug\Ticketing.Entities.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\obj\Debug\Ticketing.DAL.csproj.AssemblyReference.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\obj\Debug\Ticketing.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\obj\Debug\Ticketin.70F80F8F.Up2Date
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\obj\Debug\Ticketing.DAL.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.DAL\obj\Debug\Ticketing.DAL.pdb

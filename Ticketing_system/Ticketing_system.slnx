@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Ticketing.Entities/Ticketing.Entities.csproj" Id="e0000001-0000-0000-0000-000000000001" />
+  <Project Path="Ticketing.DAL/Ticketing.DAL.csproj" Id="d0000002-0000-0000-0000-000000000002" />
+  <Project Path="Ticketing.BLL/Ticketing.BLL.csproj" Id="b0000003-0000-0000-0000-000000000003" />
+  <Project Path="Ticketing_system/Ticketing_system.csproj" Id="459e2c38-bce9-4bac-ba2f-89901b29eba9" />
+</Solution>

@@ -1,0 +1,22 @@
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.BLL.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.BLL.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.DAL.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.Entities.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.Entities.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\bin\Debug\Ticketing.DAL.pdb
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\obj\Debug\Ticketing.BLL.csproj.AssemblyReference.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\obj\Debug\Ticketing.BLL.csproj.CoreCompileInputs.cache
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\obj\Debug\Ticketin.CF3F59AA.Up2Date
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\obj\Debug\Ticketing.BLL.dll
+C:\Users\ahsan\source\repos\Ticketing_system - Copy\Ticketing.BLL\obj\Debug\Ticketing.BLL.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.BLL.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.BLL.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.DAL.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.Entities.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.Entities.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\bin\Debug\Ticketing.DAL.pdb
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\obj\Debug\Ticketing.BLL.csproj.AssemblyReference.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\obj\Debug\Ticketing.BLL.csproj.CoreCompileInputs.cache
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\obj\Debug\Ticketin.CF3F59AA.Up2Date
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\obj\Debug\Ticketing.BLL.dll
+C:\Users\Taha\Desktop\Ticketing_system\Ticketing.BLL\obj\Debug\Ticketing.BLL.pdb
